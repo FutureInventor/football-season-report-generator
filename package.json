@@ -1,0 +1,26 @@
+{
+  "name": "football-season-report-generator",
+  "version": "1.0.0",
+  "description": "CLI tool for generating Excel season reports by combining Transfermarkt market values with WhoScored player statistics.",
+  "author": "Karolina Hudziec",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "player-season-report.mjs",
+  "scripts": {
+    "report": "node ./player-season-report.mjs",
+    "report:lewandowski": "node ./player-season-report.mjs 38253 29400"
+  },
+  "keywords": [
+    "football",
+    "transfermarkt",
+    "whoscored",
+    "excel",
+    "report",
+    "playwright"
+  ],
+  "dependencies": {
+    "json-as-xlsx": "^2.5.6",
+    "playwright": "^1.58.2"
+  }
+}
